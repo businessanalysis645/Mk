@@ -1,0 +1,6 @@
+{
+  "name": "Desert Horizon Travel Agency",
+  "description": "A premium, modern, fully responsive travel and tourism agency website portfolio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
